@@ -1,0 +1,5 @@
+days,metric,target_median,control_median,p
+30,raw,-4.65,-3.19,0.319
+30,scaled,0.32,0.15,0.343
+90,raw,-0.64,-6.46,0.669
+90,scaled,1.87,-2.55,0.572

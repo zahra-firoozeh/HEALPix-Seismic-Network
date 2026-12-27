@@ -1,0 +1,23 @@
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+# Study input, private documents and generated outputs
+author_input/
+data/
+*.dat
+*.ndk
+*.mat
+*.docx
+*.pdf
+*.zip
+rerun*/
+quick_results/
+counts_check/
+review_export/
